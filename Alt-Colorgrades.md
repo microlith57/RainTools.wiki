@@ -9,7 +9,7 @@ Normally, you can only use one colourgrade at once:
 
 ```py
 # value global to the level
-colorgrade = <colorgrade image>
+colorgrade = [colorgrade image]
 
 def vanilla_colourgrade(col):
   # directly look up how to change the colour on the colourgrade image
@@ -20,9 +20,9 @@ Using colourgrade fade triggers, you can blend between two colourgrades:
 
 ```py
 # values global to the level
-colorgrade_A = <colorgrade image>
-colorgrade_B = <colorgrade image>
-blend = <some number, 0.0 to 1.0>
+colorgrade_A = [colorgrade image]
+colorgrade_B = [colorgrade image]
+blend = [some number, 0.0 to 1.0]
 
 def vanilla_colourgrade_blended(col):
   # look up the colour on both images, and blend between the results
@@ -48,10 +48,10 @@ Each alt colourgrade step works like this:
 
 ```py
 # values specific to this alt colorgrade effect
-colorgrade_NA = <colorgrade image>
-colorgrade_NB = <colorgrade image>
-blendN = <some number, 0.0 to 1.0>
-fadeN  = <some number, 0.0 to 1.0>
+colorgrade_NA = [colorgrade image]
+colorgrade_NB = [colorgrade image]
+blendN = [some number, 0.0 to 1.0]
+fadeN  = [some number, 0.0 to 1.0]
 
 def alt_colourgrade_N(col):
   # look up the colour on both images, and blend between the results
